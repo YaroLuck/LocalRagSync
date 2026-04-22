@@ -1,2 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
 .venv
+__pycache__/
+*.pyc
+logs/
+data/
+*.sqlite
+service-account*.json
+*.log
+.pytest_cache/
+.idea/
 .idea
