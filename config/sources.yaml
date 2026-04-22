@@ -1,0 +1,17 @@
+bookstack:
+  enabled: true
+  output_dir: data/bookstack
+  page_format: markdown
+  flatten_filenames: true
+
+google_sheets:
+  enabled: true
+  output_dir: data/sheets
+  spreadsheets:
+    - id: ""
+      title: "Example Spreadsheet"
+      tabs:
+        - name: "Sheet1"
+          key_column: "id"
+          title_template: "{id}"
+          fields: []
